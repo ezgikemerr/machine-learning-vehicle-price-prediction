@@ -2,7 +2,7 @@
 
 Predicting the re-sale prices of used vehicles in Australia from their features. The project compares a baseline model, Multivariate Linear Regression, ElasticNet and K-Nearest Neighbors.
 
-> **Course:** 36106 – Machine Learning Algorithms and Applications (Assessment 1)
+> **Course:** Machine Learning Algorithms and Applications 
 > **Program:** Master of Data Science and Innovation, University of Technology Sydney (UTS), Autumn 2026
 
 ---
